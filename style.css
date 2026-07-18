@@ -1,0 +1,419 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#14110F;
+    color:#F5E6C8;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 0;
+    border-bottom:1px solid #403327;
+    margin-bottom:25px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:24px;
+    font-weight:700;
+    color:#F5E6C8;
+}
+
+.logo i{
+    color:#C8A96A;
+    font-size:28px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#D8CDBA;
+    position:relative;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#C8A96A;
+}
+
+.buttons{
+
+    margin-top:35px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    margin:0 10px;
+
+    transition:.3s;
+
+}
+
+.primary{
+
+background:#C8A96A;
+
+color:#14110F;
+
+font-weight:600;
+
+}
+
+.secondary{
+
+border:2px solid #C8A96A;
+
+color:#F5E6C8;
+
+}
+
+.primary:hover{
+
+background:#d6b47c;
+
+transform:translateY(-3px);
+
+}
+
+.secondary:hover{
+
+background:#C8A96A;
+
+color:#14110F;
+
+transform:translateY(-3px);
+
+}
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin:60px 0;
+
+}
+
+.card{
+
+    background:#2A241E;
+
+    border:1px solid #403327;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#C8A96A;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+}
+
+.card h3{
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#D8CDBA;
+
+}
+.card i{
+
+font-size:45px;
+
+margin-bottom:22px;
+
+color:#C8A96A;
+
+}
+
+table{
+
+width:100%;
+
+margin:40px 0;
+
+border-collapse:collapse;
+
+overflow:hidden;
+
+border-radius:15px;
+
+}
+
+th{
+
+background:#C8A96A;
+
+color:#14110F;
+
+}
+
+th,td{
+
+padding:18px;
+
+text-align:center;
+
+border-bottom:1px solid #403327;
+
+}
+
+tbody tr{
+
+background:#2A241E;
+
+}
+
+tbody tr:hover{
+
+background:#393229;
+
+}
+footer{
+
+margin-top:70px;
+
+padding:30px;
+
+border-top:1px solid #403327;
+
+text-align:center;
+
+color:#D8CDBA;
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+    }
+
+    .nav-links{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .hero{
+
+    background:linear-gradient(135deg,#2A241E,#1A1715);
+
+    border:1px solid #403327;
+
+    border-radius:20px;
+
+    padding:70px;
+
+    text-align:center;
+
+    margin-top:30px;
+
+}
+
+    .hero h1{
+
+        font-size:38px;
+
+    }
+
+    .hero p{
+
+        width:100%;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* ==========================
+   PAGE HEADINGS
+========================== */
+
+h2{
+    margin-top:50px;
+    margin-bottom:20px;
+    color:#F5E6C8;
+}
+
+/* ==========================
+   TABLE SPACING
+========================== */
+
+table{
+    margin-bottom:50px;
+}
+
+/* ==========================
+   TABLE ROW HOVER
+========================== */
+
+tbody tr:hover{
+    background:#35302A;
+}
+
+/* ==========================
+   ACTIVE NAVIGATION
+========================== */
+
+.nav-links a:hover{
+
+    color:#C8A96A;
+
+}
+
+.active{
+    color:#C8A96A !important;
+    font-weight:600;
+}
+
+.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:100%;
+    height:2px;
+    background:#C8A96A;
+}
+/* ==========================
+   PROGRESS BARS
+========================== */
+
+.progress-card{
+
+    margin-top:40px;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:18px;
+
+    background:#403327;
+
+    border-radius:20px;
+
+    margin:15px 0 30px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    background:#C8A96A;
+
+}
+
+/* ==========================
+   SMOOTH SCROLLING
+========================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* ==========================
+   IMAGE RESPONSIVE
+========================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+/* ==========================
+   SELECTION
+========================== */
+
+::selection{
+
+    background:#C8A96A;
+
+    color:#14110F;
+
+}
+
+/* ==========================
+   TRANSITIONS
+========================== */
+
+.card,
+.btn,
+.nav-links a{
+
+    transition:0.3s ease;
+
+}
