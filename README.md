@@ -19,3 +19,7 @@ A responsive multi-page Hotel Payment Tracking System developed using HTML5 and 
 ## Author
 
 Udaya Raghavendra
+
+## Payment totals
+
+Use the search box on the payments page to narrow the table. **Download totals** writes counts and amounts by payment status to a CSV, excluding booking details and guest names. Use sample data only.

@@ -10,7 +10,7 @@
 
     <title>Payments</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    
 
     <link rel="stylesheet"
     href="style.css">
@@ -49,7 +49,7 @@
 
     <p>
 
-        Manage and monitor hotel payment records
+        Explore sample hotel payment records
         efficiently with an organized payment table.
 
     </p>
@@ -63,7 +63,7 @@
 
         <h3>Total Payments</h3>
 
-        <p>₹4,80,000</p>
+        <p>₹31,750</p>
 
     </div>
 
@@ -73,7 +73,7 @@
 
         <h3>Pending</h3>
 
-        <p>12 Payments</p>
+        <p>2 Payments</p>
 
     </div>
 
@@ -83,7 +83,7 @@
 
         <h3>Completed</h3>
 
-        <p>158 Payments</p>
+        <p>3 Payments</p>
 
     </div>
 
@@ -91,6 +91,14 @@
 
 <h2>Payment Records</h2>
 
+<label for="lookup">Find a guest, payment or room</label>
+<input type="search" id="lookup" style="padding:12px;border-radius:8px;margin:12px">
+<select id="state" aria-label="Payment status" style="padding:12px;border-radius:8px">
+<option>All</option><option>Paid</option><option>Pending</option></select>
+<aside aria-label="Filtered payment summary" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:16px 20px;background:#172c2b;color:#ecfff9;border-radius:12px;margin:12px 0">
+  <output id="ledgerSummary" aria-live="polite"></output>
+  <button id="saveSummary" type="button" style="background:#c5eadb;color:#17372d;font-weight:600;padding:9px 16px;border:0;border-radius:8px;cursor:pointer">Download totals</button>
+</aside>
 <table>
 
 <thead>
@@ -219,6 +227,7 @@
 
 </div>
 
+<script src="summary.js"></script>
 </body>
 
 </html>
