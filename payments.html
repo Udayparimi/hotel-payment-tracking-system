@@ -15,6 +15,7 @@
     <link rel="stylesheet"
     href="style.css">
 
+    <link rel="stylesheet" href="ledger.css">
 </head>
 
 <body>
@@ -49,47 +50,16 @@
 
     <p>
 
-        Explore sample hotel payment records
-        efficiently with an organized payment table.
+        Inspect sample bookings and compare outstanding balances.
 
     </p>
 
 </section>
-<section class="cards">
-
-    <div class="card">
-
-        <i class="fa-solid fa-wallet"></i>
-
-        <h3>Total Payments</h3>
-
-        <p>₹31,750</p>
-
-    </div>
-
-    <div class="card">
-
-        <i class="fa-solid fa-hourglass-half"></i>
-
-        <h3>Pending</h3>
-
-        <p>2 Payments</p>
-
-    </div>
-
-    <div class="card">
-
-        <i class="fa-solid fa-circle-check"></i>
-
-        <h3>Completed</h3>
-
-        <p>3 Payments</p>
-
-    </div>
-
-</section>
-
-<h2>Payment Records</h2>
+<section class="shift-cards" aria-label="Matching totals">
+  <div><span>Collected</span><b id="paidValue">—</b></div>
+  <div><span>Pending</span><b id="openValue">—</b></div>
+  <div><span>Total billed</span><b id="billValue">—</b></div>
+</section><h2>Payment Records</h2>
 
 <label for="lookup">Find a guest, payment or room</label>
 <input type="search" id="lookup" style="padding:12px;border-radius:8px;margin:12px">
